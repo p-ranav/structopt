@@ -13,6 +13,9 @@
   <a href="https://conan.io/center/structopt/0.1.2">
     <img src="https://img.shields.io/badge/Conan-package-blueviolet" alt="conan package"/>
   </a>
+  <a href="https://vcpkg.io/en/package/structopt">
+    <img src="https://img.shields.io/vcpkg/v/structopt" alt="vcpkg port"/>
+  </a>
   <a href="https://travis-ci.com/p-ranav/structopt">
     <img src="https://travis-ci.com/p-ranav/structopt.svg?branch=master" alt="ci status"/>
   </a>
